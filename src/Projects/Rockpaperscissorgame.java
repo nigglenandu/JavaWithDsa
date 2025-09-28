@@ -3,14 +3,17 @@ package Projects;
 import java.util.Random;
 import java.util.Scanner;
 
+// Rock-Paper-Scissors Game
 class Rockpaperscissorgame {
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        System.out.println("Best of luck");
-        Random random = new Random();
+        Scanner sc = new Scanner(System.in);          // Scanner for user input
+        System.out.println("Best of luck!");
+        Random random = new Random();                 // Random for computer choice
 
+        // Play 3 rounds
         for(int i=1; i<=3; i++){
 
+            // Show round number
             if(i==1){
                 System.out.println("\n1st match...!");
             }
@@ -21,32 +24,42 @@ class Rockpaperscissorgame {
                 System.out.println("Last match...!");
             }
 
-
+            // Computer chooses a random number: 0 = Rock, 1 = Paper, 2 = Scissors
             int computerinput = random.nextInt(3);
 
-            System.out.println("Enter 0 for rock, 1 for paper, 2 for scissors");
+            // User enters choice
+            System.out.println("Enter 0 for Rock, 1 for Paper, 2 for Scissors:");
             int userinput = sc.nextInt();
 
-            if (userinput == computerinput){
-                System.out.println("draw");
+            // Game logic
+            if (userinput == computerinput) {
+                // Both choose same → Draw
+                System.out.println("It's a Draw!");
             }
-            else if(userinput==0 && computerinput==1 || userinput==1 && computerinput==2 || userinput==2 && computerinput==1 ){
-                System.out.println("computer win....! \n Try again");
+            // Computer wins cases
+            else if( (userinput==0 && computerinput==1) ||   // Paper beats Rock
+                    (userinput==1 && computerinput==2) ||   // Scissors beat Paper
+                    (userinput==2 && computerinput==0) ) {  // Rock beats Scissors
+                System.out.println("Computer Wins! 😢 Try again.");
             }
-            else{
-                System.out.println("Congratulation you win...!");
+            // Otherwise, User wins
+            else {
+                System.out.println("🎉 Congratulations, You Win!");
             }
 
+            // Show what computer chose
             if(computerinput==0){
-                System.out.println("computer chose rock \n");
+                System.out.println("Computer chose Rock \n");
             }
             else if(computerinput==1){
-                System.out.println("computer chose paper \n");
+                System.out.println("Computer chose Paper \n");
             }
             else {
-                System.out.println("computer chose scissors \n");
+                System.out.println("Computer chose Scissors \n");
             }
         }
-        System.out.println("Game finished \n Thank you");
+
+        // End of game message
+        System.out.println("Game Finished! Thank you for playing.");
     }
 }
