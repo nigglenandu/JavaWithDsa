@@ -1,5 +1,5 @@
 
-package Assignment.A01_If_else.A02LogicalOperator;
+package Assignment.A01_If_else.A01Basic;
 
 /*
 Award scholarship if marks are at least 85
