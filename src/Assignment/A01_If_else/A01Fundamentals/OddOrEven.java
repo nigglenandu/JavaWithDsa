@@ -1,4 +1,4 @@
-package Assignment.FirstProgram;
+package Assignment.A01_If_else.A01Fundamentals;
 
 import java.util.Scanner;
 
