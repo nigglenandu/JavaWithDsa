@@ -1,5 +1,7 @@
 package Assignment.Array;
 
+import static java.lang.Math.max;
+
 class A1FindHighestAltitude {
 
     public int largestAltitude(int[] gain) {
@@ -13,6 +15,11 @@ class A1FindHighestAltitude {
                 highest = altitude;
             }
         }
+
+//        for (int i = 0; i < gain.length; i++) {
+//            altitude += gain[i];
+//            highest = Math.max(highest, altitude);
+//        }
 
         return highest;
     }
