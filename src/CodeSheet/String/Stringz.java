@@ -1,4 +1,4 @@
-package CodeSheet;
+package CodeSheet.String;
 
 import java.util.Arrays;
 

@@ -1,4 +1,4 @@
-package CodeSheet;
+package CodeSheet.String;
 
 public class StringTopic {
     public static void main(String[] args) {

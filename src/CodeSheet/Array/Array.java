@@ -1,4 +1,6 @@
-package CodeSheet;
+package CodeSheet.Array;
+
+import java.util.Arrays;
 
 public class Array {
     public static void main(String[] args) {
@@ -11,7 +13,7 @@ public class Array {
 
         // Printing all elements using a for loop
         for(int i = 0; i <= 3; i++){
-            System.out.println(names[i]);  // prints each name one by one
+            System.out.print(names[i]);  // prints each name one by one
         }
 
         // Printing all elements using a for-each loop (enhanced for loop)
@@ -25,5 +27,8 @@ public class Array {
 
         // Printing the total number of elements in the array
         System.out.println("length: " + names.length);  // Output: 4
+
+        Arrays.sort(names);
+        System.out.println("sorted array: " + Arrays.toString(names));
     }
 }
